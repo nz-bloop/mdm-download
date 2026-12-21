@@ -1,3 +1,3 @@
-MDM Android newest: 1.6.19
-url=https://github.com/nz-bloop/mdm-download/releases/download/android-v1.6.19/MDM-Android-v1.6.19.apk
-sha256=a694c60d5bc1715028671f23007139a9a47c6a03360de96b16f2c7eb82f53581
+MDM Android newest: 1.6.20
+url=https://github.com/nz-bloop/mdm-download/releases/download/android-v1.6.20/MDM-Android-v1.6.20.apk
+sha256=bc65398becbe03296534f16fa409630b44e44d1d51a965c6d5a331f0dca72824
